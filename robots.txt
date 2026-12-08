@@ -13,6 +13,8 @@ Allow: /
 User-agent: *
 Allow: /
 
+Sitemap: https://anilravadaofficial.github.io/sitemap_index.xml
+
 Sitemap: https://anilravadaofficial.github.io/sitemap.xml
 
 Sitemap: https://anilravadaofficial.github.io/video-sitemap.xml
