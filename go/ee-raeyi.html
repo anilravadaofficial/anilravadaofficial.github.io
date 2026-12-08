@@ -457,7 +457,7 @@
 <section class="card">
   <h2>Quick Preview &amp; Chorus Lyrics</h2>
   <div class="video-wrap">
-    <iframe src="https://www.youtube.com/embed/OdZtXHJem1M" title="Ee RAEYI (ఈ రేయి) | New Telugu Christmas Songs 2026 | Christian | Philip Gariki | Anil Ravada" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/OdZtXHJem1M?rel=0&amp;list=PLrsspvww7tXO0pX9Q0GX8WSxWOxvY0y4Z&amp;enablejsapi=1" title="Ee RAEYI (ఈ రేయి) | New Telugu Christmas Songs 2026 | Christian | Philip Gariki | Anil Ravada" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
   <pre class="lyrics">సర్వోన్నతమైన స్థలములలో దేవునికి మహిమ
 సర్వ జనులకు ఆనందము తన ప్రజలకు సమాధానము
@@ -469,11 +469,9 @@
   <p>Privacy Notice: This page uses Meta Pixel (<code>2434979117258475</code>) strictly to measure campaign link performance while linking to YouTube &amp; WhatsApp.</p>
 </footer>
 </div>
-</main>
+
 <script>
-  if (typeof fbq === 'function') {
-    fbq('track', 'ViewContent', {content_name: 'Ee RAEYI 2026', content_ids: ['OdZtXHJem1M'], content_type: 'video'});
-  }
+  if (typeof fbq === 'function') { fbq('track', 'ViewContent', {content_ids: ["OdZtXHJem1M"], content_type: 'video'}); }
   (function () {
     var ytBtn = document.getElementById('open-yt-app');
     var waBtn = document.getElementById('share-wa');
@@ -507,9 +505,7 @@
     }
     if (ytBtn) {
       ytBtn.addEventListener('click', function (ev) {
-        if (typeof fbq === 'function') {
-          fbq('trackCustom', 'YouTubeAppLaunch', {video_id: 'OdZtXHJem1M'});
-        }
+        if (typeof fbq === 'function') { fbq('trackCustom', 'YouTubeAppLaunch', {video_id: "OdZtXHJem1M"}); }
         if (/Android/i.test(ua)) {
           ev.preventDefault();
           launchWithCleanFallback(intentUrl);
@@ -521,9 +517,8 @@
     }
     if (waBtn) {
       waBtn.addEventListener('click', function () {
-        if (typeof fbq === 'function') {
-          fbq('trackCustom', 'WhatsAppShareClick', {video_id: 'OdZtXHJem1M'});
-        }
+        if (typeof fbq === 'function') { fbq('trackCustom', 'WhatsAppShareClick', {video_id: "OdZtXHJem1M"}); }
+        
       });
     }
   })();
