@@ -13,6 +13,7 @@
   <meta property="og:image" content="https://i.ytimg.com/vi/3yBCm0E1pHA/hqdefault.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <title>Must watch Gospel Legandary Music Director PJD Kumar Anna Amazing Violin Play | Anil Ravada Official</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%239e1b24'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fde68a' font-family='sans-serif' font-weight='700'%3EY%3C/text%3E%3C/svg%3E" />
   <link rel="canonical" href="https://anilravadaofficial.github.io/videos/3yBCm0E1pHA.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -43,6 +44,7 @@
       font-family: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
       margin: 0;
       color: var(--ink);
+      overflow-wrap: anywhere;
       background:
         radial-gradient(circle at top right, rgba(161, 98, 7, 0.09), transparent 36%),
         radial-gradient(circle at top left, rgba(158, 27, 36, 0.07), transparent 32%),
@@ -153,6 +155,9 @@
     .filter-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 0.85rem; }
     .search-input {
       flex: 1 1 280px;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
       min-height: 44px;
       padding: 0.65rem 0.95rem;
       border-radius: 999px;
@@ -187,15 +192,18 @@
       padding: 1.2rem 1.35rem;
       margin-bottom: 1.15rem;
       box-shadow: var(--shadow-sm);
+      overflow-wrap: anywhere;
     }
+    .card p, .card li, .card a, .hero, .site-header, .site-footer { overflow-wrap: anywhere; word-break: break-word; }
     .video-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
       gap: 1.15rem;
     }
     .video-card {
       display: flex;
       flex-direction: column;
+      min-width: 0;
       padding: 0;
       margin-bottom: 0;
       overflow: hidden;
