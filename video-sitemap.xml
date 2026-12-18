@@ -231,7 +231,7 @@
     <priority>0.8</priority>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/II5yhWYniMM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Telugu Christian Worship Piano Lesson 8 | Beginner Keyboard Chords & Notes | Anil Ravada</video:title>
+      <video:title>Telugu Christian Worship Piano Lesson 8 | Beginner Keyboard Chords &amp; Notes | Anil Ravada</video:title>
       <video:description>Official Video release in Music Lessons / Classes by Anil Ravada Official (@AnilRavada).</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/II5yhWYniMM?rel=0</video:player_loc>
       <video:duration>372</video:duration>
