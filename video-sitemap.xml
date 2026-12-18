@@ -1035,4 +1035,19 @@
       <video:live>no</video:live>
     </video:video>
   </url>
+  <url>
+    <loc>https://anilravadaofficial.github.io/songs/telugu-christmas-songs-2026-1hr-jukebox.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.95</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FiytRAKbmec/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Telugu Christmas Songs 2026 Non Stop 1 Hour Jukebox | Anil Ravada</video:title>
+      <video:description>65-Minute Non-Stop 12-Song Official Telugu Christmas 2026 &amp; Worship Jukebox with bilingual subtitles.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/FiytRAKbmec?rel=0</video:player_loc>
+      <video:duration>3931</video:duration>
+      <video:publication_date>2026-12-18T21:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
 </urlset>
